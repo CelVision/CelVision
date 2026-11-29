@@ -1,4 +1,7 @@
-##Hello world and Hello to you!
+##Hello world and Hello to you
+
+Currently year 2 CS student
+
 
 <!--
 **CelVision/CelVision** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
